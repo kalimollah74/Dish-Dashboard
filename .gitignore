@@ -1,2 +1,14 @@
-echo "node_modules/"
-echo ".env" 
+node_modules/
+client/node_modules/
+server/node_modules/
+
+.env
+client/.env
+server/.env
+
+client/build/
+server/build/
+
+*.log
+.DS_Store
+Thumbs.db
